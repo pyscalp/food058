@@ -1,0 +1,7 @@
+// public/images/gallery-3.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="#D97706" stroke="#B45309" stroke-width="2">
+  <rect width="200" height="150" rx="10" ry="10" fill="#FBBF24"/>
+  <path d="M50 75 Q100 25 150 75 T50 75" fill="#D97706"/>
+  <circle cx="100" cy="75" r="20" fill="#FBBF24"/>
+  <text x="100" y="80" font-family="sans-serif" font-size="20" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Food 3</text>
+</svg>

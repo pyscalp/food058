@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="#16A34A" stroke="#047857" stroke-width="2">
+  <rect width="200" height="150" rx="10" ry="10" fill="#D1FAE5"/>
+  <path d="M50 50 C50 20 150 20 150 50 C150 80 50 80 50 50 Z" fill="#16A34A"/>
+  <text x="100" y="80" font-family="sans-serif" font-size="20" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Dish 2</text>
+</svg>
